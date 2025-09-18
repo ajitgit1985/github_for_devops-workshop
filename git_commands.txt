@@ -1,0 +1,169 @@
+ git versionb
+    2  git --version
+    3  pwd
+    4  git clone  https://github.com/Athaxv/NICSI-procurement-platform.git
+    5  git clone  https://github.com/Athaxv/NICSI-procurement-platform.git
+    6  git clone  https://github.com/Athaxv/NICSI-procurement-platform.git
+    7  git clone --branch Implemented-tendering-with-gfr https://github.com/Athaxv/NICSI-procurement-platform.git
+    8  git clone  https://github.com/Athaxv/NICSI-procurement-platform.git
+    9  git clone --branch Implemented-tendering-with-gfr https://github.com/Athaxv/NICSI-procurement-platform.git
+   10  git clone https://github.com/ajitgit1985/boardgameeee.git
+   11  ls
+   12  git clone https://github.com/ajitgit1985/boardgameeee.git
+   13  lsw
+   14  ls
+   15  ls
+   16  cd boardgameeee/
+   17  ls
+   18  git clone https://github.com/ajitgit1985/project-game1.git
+   19  ls
+   20  cd project-game1/
+   21  ls
+   22  ls -a
+   23  ls
+   24  git add .
+   25  git commit -m "added source code"
+   26   git config --global user.email "ajit.kuboos@gmail.com"
+   27   git config --global user.name "ajitgit85"
+   28  git config--list
+   29  git config --list
+   30  git commit -m "added source code"
+   31  git push origin main
+   32  git log --oneline
+   33  touch ajit.txt
+   34  git add  ajit.txt
+   35  git status
+   36  git commit -m "added new file"
+   37  git push origin main
+   38  ls
+   39  cd project-game1/
+   40  ls
+   41  git log -online
+   42  git log-online
+   43  git status
+   44  git log
+   45  git remote
+   46  git log --oneline
+   47  touch dhiraj.txt
+   48  git add dhiraj.txt
+   49  git status
+   50  git commit -m  "addeed file dhiraj"
+   51  git status
+   52  git push origin main
+   53  git branch
+   54  git branch -r
+   55  git checkout devlop
+   56  git branch -r
+   57  git checkout devlop
+   58  git branch -r
+   59  git branch -r
+   60  git fetch origin
+   61  git branch
+   62  git branch -r
+   63  git checkout devlop
+   64  ls
+   65  git pull
+   66  git branch feature
+   67  git checkout feature
+   68  ls
+   69  touch 4.txt 3.txt
+   70  ls
+   71  git add .
+   72  git status
+   73  git commit -m "addede new file"
+   74  git status
+   75  git push origin feature
+   76  git push origin --delete feature
+   77  git --oneline
+   78  git log --oneline
+   79  git checkout main
+   80  git checkout devlop
+   81  touch newfile.txt
+   82  git add .
+   83   git status
+   84  git log
+   85  git commit -m "added newfile.txt"
+   86  git push origin devlop
+   87  touch newfile2.txt
+   88  git add .
+   89  git commit -m "added newfile2.txt"
+   90  git push origin devlop
+   91  git log --oneline
+   92  git checkout
+   93  git checkout main
+   94  git merge devlop
+   95  git log --oneline
+   96  git push origin main
+   97  git pusll
+   98  git merge devlop
+   99  git log --oneline
+  100  git push origin main
+  101  git pull origin main --rebase
+  102  git push origin main
+  103  git checkout devlop
+  104  touch 6.txt
+  105  git add .
+  106  git commit -m "added6.txt"
+  107  touch 6.txt
+  108  git add .
+  109  git commit -m "added 7.txt"
+  110  git status
+  111  git log --oneline
+  112  git push origin devlop
+  113  git log --oneline
+  114  git checkout main
+  115  git rebase devlop
+  116  git log --oneline
+  117  rm 6.txt
+  118  touch 1.txt
+  119  touch 2.txt
+  120  vi 1.txt
+  121  vi 2.txt
+  122  git add .
+  123  git commit -m "added 1.2 text file"
+  124  ls
+  125  vi 1.txt
+  126  vi 2.txt
+  127  git stash
+  128  cat 1.txt
+  129  git push origin main
+  130  git fetch origin
+  131  git push origin main
+  132  git pull --rebase origin main
+  133  git push origin main
+  134  git stash pop
+  135  cat 1.txt
+  136  ls -la
+  137  top
+  138  netstat -tuln
+  139  nohup
+  140  fdisk -l or lsblk
+  141  route -n
+  142  git init
+  143  ls -a
+  144  ll -a
+  145  git status
+  146  python testing.py
+  147  git status
+  148  git add testing.py
+  149  git status
+  150  git rm --cached .
+  151  git rm --cached testing.py
+  152  git status
+  153  git add testing.py
+  154  git status
+  155  git log
+  156  git commit -m "added testing file"
+  157  git status
+  158  rm testing.py
+  159  git status
+  160  git logoneline
+  161  git log --oneline
+  162  ls
+  163  git restore testing.py
+  164  git log --oneline
+  165  git status
+  166  rm testing.py
+  167  git restore testing.py
+  168  git history
+  169  history
