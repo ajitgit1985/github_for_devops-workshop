@@ -167,3 +167,4 @@
   167  git restore testing.py
   168  git history
   169  history
+  hello git git status
